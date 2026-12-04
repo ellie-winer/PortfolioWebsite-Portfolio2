@@ -84,9 +84,9 @@ text-decoration: underline;
 color: #070F51;
 text-shadow:
         1px -1px 0 #FFFDD5,
-        3px 3px 0 #FFFDD5;
-       -3px 3px 0 #FFFDD5;
-       -1px -1px 0 #FFFDD5;
+        3px 3px 0 #FFFDD5,
+       -3px 3px 0 #FFFDD5,
+       -1px -1px 0 #FFFDD5
 }
 
 .subtitle {
@@ -101,6 +101,14 @@ margin-top: 10px}
 .contact-page {
  background-color: #849ED9;
  color: #442974;
+}
+
+.contact-page a {
+  color: #070F51;
+}
+
+.contact-page a:hover {
+  color: #F5DE90;
 }
 
 .container {
